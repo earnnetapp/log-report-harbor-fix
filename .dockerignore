@@ -1,0 +1,13 @@
+.git
+.github
+.dynamo
+.harbor
+solution
+tests
+__pycache__
+*.pyc
+.venv
+venv
+node_modules
+.vscode
+.idea
